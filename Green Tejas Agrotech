@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Tejas Agro Tech, Rajsamand</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto&display=swap');
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+        header {
+            background: url('https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=1350&q=80') no-repeat center center/cover;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+            position: relative;
+        }
+        header h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 40px;
+            margin: 0 0 20px 0;
+        }
+        header p {
+            font-size: 18px;
+            margin: 0;
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #28A745;
+            flex-wrap: wrap;
+        }
+        nav a {
+            color: white;
+            padding: 15px 20px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        nav a:hover {
+            background-color: #1e7e34;
+        }
+        section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+        h2 {
+            color: #28A745;
+            margin-bottom: 40px;
+        }
+        .products, .gallery {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .product-card, .gallery img {
+            background-color: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            width: 250px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        .product-card:hover, .gallery img:hover {
+            transform: scale(1.05);
+        }
+        .gallery img {
+            width: 250px;
+            height: 150px;
+            object-fit: cover;
+        }
+        footer {
+            background-color: #28A745;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+        a.button {
+            background-color: #FFD700;
+            color: black;
+            padding: 10px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            display: inline-block;
+            margin-top: 20px;
+        }
+        a.button:hover {
+            background-color: #e6c200;
+        }
+        .whatsapp-button {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #25D366;
+            color: white;
+            padding: 15px;
+            border-radius: 50%;
+            font-size: 24px;
+            text-decoration: none;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Green Tejas Agro Tech, Rajsamand</h1>
+    <p>Premium Seeds, Pesticides & Spray Machines for Healthy Crops</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About Us</a>
+    <a href="#products">Products</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact Us</a>
+</nav>
+
+<section id="home">
+    <h2>Welcome</h2>
+    <p>Green Tejas Agro Tech is committed to providing farmers with top-quality seeds, effective pesticides, and durable spray machines to ensure better crop yield and sustainable farming.</p>
+    <a class="button" href="#contact">Contact Us</a>
+</section>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>Located in Kankroli, Rajsamand, Green Tejas Agro Tech specializes in high-quality agricultural solutions including seeds, pesticides, and spray machines for all types of farmers.</p>
+</section>
+
+<section id="products">
+    <h2>Our Products & Services</h2>
+    <div class="products">
+        <div class="product-card">
+            <h3>Seeds</h3>
+            <p>High-quality seeds: Wheat, Mustard, Maize, and more.</p>
+        </div>
+        <div class="product-card">
+            <h3>Pesticides</h3>
+            <p>Bio-friendly, Chemical, and Organic pesticides for healthy crops.</p>
+        </div>
+        <div class="product-card">
+            <h3>Spray Machines</h3>
+            <p>Manual, Battery-operated, and Motorized spray machines for efficient farming.</p>
+        </div>
+    </div>
+</section>
+
+<section id="gallery">
+    <h2>Gallery</h2>
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1581092333904-4d6b1b6f32b4?auto=format&fit=crop&w=500&q=80" alt="Seeds">
+        <img src="https://images.unsplash.com/photo-1592928300530-8c6c362cb2a7?auto=format&fit=crop&w=500&q=80" alt="Pesticides">
+        <img src="https://images.unsplash.com/photo-1592928300527-6e58c1d98d34?auto=format&fit=crop&w=500&q=80" alt="Spray Machine">
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>📍 Kankroli, Rajsamand, Rajasthan – 313324</p>
+    <p>📞 +91 8058070333</p>
+    <p>✉ info@greentejasagrotech.com</p>
+</section>
+
+<footer>
+    <p>&copy; 2026 Green Tejas Agro Tech, Rajsamand</p>
+</footer>
+
+<a href="https://wa.me/918058070333" target="_blank" class="whatsapp-button">💬</a>
+
+</body>
+</html>
